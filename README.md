@@ -136,6 +136,16 @@ The app provides two pages:
 - **Model Evaluation:** View the StratifiedKFold cross-validation comparison (training data only), the selected best model, and its single final held-out test evaluation (accuracy, precision, recall, F1-score, confusion matrix, classification report, and full training set metrics for overfitting checks).
 
 ---
+## 📸 Application Screenshots
+
+\<p align="center">   \<img src="screenshot/1.png" width="45%" alt="SafeMail Screenshot 1">   \<img src="screenshot/2.png" width="45%" alt="SafeMail Screenshot 2"> \</p>
+
+\<p align="center">   \<img src="screenshot/7.png" width="45%" alt="SafeMail Screenshot 7">   \<img src="screenshot/9.png" width="45%" alt="SafeMail Screenshot 9"> \</p>
+
+\<p align="center">
+&#x20; \<img src="screenshot/12.png" width="45%" alt="SafeMail Screenshot 12">
+\</p>
+
 
 ## Limitations
 
