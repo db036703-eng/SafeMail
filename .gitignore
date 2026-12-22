@@ -1,0 +1,35 @@
+# Python bytecode & caches
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# Datasets (keep only data/README.md)
+data/*
+!data/README.md
+
+# Trained model binaries & metadata (keep folder via .gitkeep)
+models/*
+!models/.gitkeep
+
+# Generated reports & charts (keep folder via .gitkeep)
+reports/*
+!reports/.gitkeep
+
+# Streamlit secrets & local config
+.streamlit/secrets.toml
+
+# IDE / OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
